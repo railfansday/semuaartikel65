@@ -4,8 +4,14 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/semuaartikel65/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 14:47:59 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:31:13 -0000</lastBuildDate>
     
+            <item>
+                <title>What is the 80-20 charging rule for your phone battery?</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/what-is-the-80-20-charging-rule-for-your-phone-battery-5428.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/what-is-the-80-20-charging-rule-for-your-phone-battery-5428.html</guid>
+                <description>Keeping your phone at 100 percent might not be as harmless as it sounds. It might seem like a good idea to keep your batteries charged to 100 percent, since it reduces the chances you'll be stuck without power when you need it. But if you've looking to extend your battery life, y...</description>
+            </item>
             <item>
                 <title>Industry News: Tesla might keep Cybertruck alive a little longer</title>
                 <link>https://railfansday.github.io/semuaartikel65/artikel/industry-news-tesla-might-keep-cybertruck-alive-a-little-longer-5281.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/semuaartikel65/artikel/latest-update-one-ui-95-could-save-your-galaxy-s24-s25-from-the-9-4412.html</link>
                 <guid>https://railfansday.github.io/semuaartikel65/artikel/latest-update-one-ui-95-could-save-your-galaxy-s24-s25-from-the-9-4412.html</guid>
                 <description>Sources indicate that any massive software patch can come with its share of problems. For Samsung, those problems appeared in the form of battery drain. A recent update suggests a fix is in the works. A user in Samsung's Turkish community reiterated problems they've experienced s...</description>
-            </item>
-            <item>
-                <title>Breaking: Robots could be doing household chores in just 1-2 years, Chinese EV firm says</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/breaking-robots-could-be-doing-household-chores-in-just-1-2-years-4408.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/breaking-robots-could-be-doing-household-chores-in-just-1-2-years-4408.html</guid>
-                <description>BEIJING — The household robot could soon become a reality, Brian Gu, co-president of Xpeng, a Chinese electric car company which has entered the humanoids space, told CNBC. "Maybe after successful deployment into commercial settings, maybe another one to two years, we can start t...</description>
             </item>
 </channel>
 </rss>
