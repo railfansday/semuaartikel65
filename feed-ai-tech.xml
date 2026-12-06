@@ -4,8 +4,14 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/semuaartikel65/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:31:13 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:30:06 -0000</lastBuildDate>
     
+            <item>
+                <title>Google Antigravity resets Gemini quota &amp; upgrades remote agents, now has 5M customers</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/google-antigravity-resets-gemini-quota-upgrades-remote-agents-now-5431.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/google-antigravity-resets-gemini-quota-upgrades-remote-agents-now-5431.html</guid>
+                <description>After sharing the latest Gemini 4 Neon metrics yesterday, Google on Saturday touted that Antigravity has reached 5 million weekly active consumers. According to recent reports, in announcing this new stat, Google this afternoon reset the Gemini quota for everyone. We learned on F...</description>
+            </item>
             <item>
                 <title>6 products and services Microsoft discontinued in 2026</title>
                 <link>https://railfansday.github.io/semuaartikel65/artikel/6-products-and-services-microsoft-discontinued-in-2026-5426.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/semuaartikel65/artikel/jensen-huangs-drubbing-in-washington-has-open-source-ai-developer-5350.html</link>
                 <guid>https://railfansday.github.io/semuaartikel65/artikel/jensen-huangs-drubbing-in-washington-has-open-source-ai-developer-5350.html</guid>
                 <description>As Nvidia CEO Jensen Huang endured hours in the Washington, D.C. hot seat this week, answering questions about whether he or his company jeopardized U.S. national security and potentially broke laws in the process, one group in the AI community held its collective breath: open-so...</description>
-            </item>
-            <item>
-                <title>Tech Report: How to access the redesigned ChatGPT app</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/tech-report-how-to-access-the-redesigned-chatgpt-app-5349.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/tech-report-how-to-access-the-redesigned-chatgpt-app-5349.html</guid>
-                <description>OpenAI's redesign puts its AI agents front and center. Last month, OpenAI's Thibault Sottiaux shared on X that the organization was beginning to roll out a latest mobile experience for ChatGPT. Today, the redesign is getting a broader release, and many of the platform's users can...</description>
             </item>
 </channel>
 </rss>
