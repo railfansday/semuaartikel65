@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to reduce the amount of RAM Discord is using</title>
+    <meta name="description" content="Discord uses heaps of RAM, but there are a few quick fixes to bring those numbers down. According to recent reports, when thinking about the most RAM-inten">
+    <link rel="canonical" href="https://railfansday.github.io/semuaartikel65/artikel/how-to-reduce-the-amount-of-ram-discord-is-using-5808.html">
+    <meta property="og:title" content="How to reduce the amount of RAM Discord is using">
+    <meta property="og:description" content="Discord uses heaps of RAM, but there are a few quick fixes to bring those numbers down. According to recent reports, when thinking about the most RAM-inten">
+    <meta property="og:image" content="https://www.engadget.com/img/gallery/how-to-reduce-the-amount-of-ram-discord-is-using/l-intro-1796153743.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/semuaartikel65/artikel/how-to-reduce-the-amount-of-ram-discord-is-using-5808.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to reduce the amount of RAM Discord is using", "image": ["https://www.engadget.com/img/gallery/how-to-reduce-the-amount-of-ram-discord-is-using/l-intro-1796153743.jpg"], "datePublished": "2026-12-08T16:15:00+00:00", "dateModified": "2026-12-08T17:18:37.472482", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/semuaartikel65/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/semuaartikel65/artikel/how-to-reduce-the-amount-of-ram-discord-is-using-5808.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to reduce the amount of RAM Discord is using</h1>
+        <div class="meta-line">🌐 Source: <strong>Engadget</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 3 min read (512 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Discord uses heaps of RAM, but there are a few quick fixes to bring those numbers down.</li><li style='margin-bottom:6px;'>According to recent reports, when thinking about the most RAM-intensive programs you might have running, Discord might not be the first to come to mind.</li><li style='margin-bottom:6px;'>Sources indicate that discord's revised age verification policy may be the app's hottest controversy, but its RAM consumption has been a constant talking point for a while.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5808"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5808"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5808"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How to reduce the amount of RAM Discord is using" loading="lazy" src="https://www.engadget.com/img/gallery/how-to-reduce-the-amount-of-ram-discord-is-using/l-intro-1796153743.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5808">Discord uses heaps of RAM, but there are a few quick fixes to bring those numbers down.</p>
+<p>According to recent reports, when thinking about the most RAM-intensive programs you might have running, Discord might not be the first to come to mind. However, Discord is actually infamous for the amount of RAM it uses — with the site taking up anywhere from 1GB to 4GB on Windows 11. While the site's developers have been working on reducing this number for the past year, there are steps you can take right now to bring this number down.</p>
+<p>Sources indicate that discord's revised age verification policy may be the app's hottest controversy, but its RAM consumption has been a constant talking point for a while. Being an Electron app, Discord essentially works like a browser that takes up an exponential amount of RAM. Just as a browser uses up more RAM every time you open a upcoming tab, every server and message in Discord takes up more and more memory, bit by bit — and every time you load that history, you use up more memory.</p>
+<p id="sec-mid-5808">Industry observers note that luckily, there are some easy steps you can take to bring this RAM consumption down. Begin by heading to User Settings (the cog icon next to your profile on desktop) and start with Accessibility; set sticker animations to Animate on interaction and toggle off Play GIFs when Discord is focused, both of which will reduce RAM increases from animation replays. Then, find Game Overlay and disable both Enable Overlay and Enable Legacy Overlay, saving any extra RAM usage that comes from that extra information.</p>
+<p>It has been revealed that to really stop Discord from eating into your RAM on Windows 11 and other systems, head down to System and turn off Enable Hardware Acceleration. Hardware Acceleration uses your GPU to run Discord more smoothly, which takes up more RAM in exchange for a better user experience. While you're at it, if you don't mind voice chat quality taking a hit, scroll up to Voice &amp; Video, toggle off Echo Cancellation and set Noise Suppression to "None.".</p>
+<p>Sources indicate that changing your settings isn't the only way to cut down on Discord's appetite for RAM. By right-clicking on a server, you can choose to Mute, Hide, or Leave — all of which will cut down on consumption, so consider cleaning out some of the servers you don't frequent anymore. Furthermore, if you hit Ctrl+R while in Discord, you can refresh the application to sort out any immediate runaway RAM, and you can manually clear Discord's cache data by opening the program and hitting Win+R, typing "%appdata%DiscordCache" and deleting the "Cache Data" folder – which will get rid of temporarily saved image and emoji data without harming your account.</p>
+<p id="sec-end-5808">In terms of what the site itself is doing to make this process easier, Discord has been testing a latest "lightweight" mode to free up resources while gaming. The site will start rolling out experimental versions of this mode soon to random accounts.</p>
+<p style="margin-top: 25px;">
+<a href="https://www.engadget.com/2335562/how-to-reduce-ram-amount-discord-usage/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-ag-5872.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5872. Inco AI wants to speed up AI inference using, you guessed it, AI agents
+        </a>
+        
+        <a href="breaking-if-youve-ever-used-doordash-before-your-personal-info-pr-5841.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5841. Breaking: If you’ve ever used DoorDash before, your personal info probably got stolen using AI
+        </a>
+        
+        <a href="reddit-is-now-using-age-prediction-globally-5555.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5555. Reddit is now using age prediction globally
+        </a>
+        
+        <a href="tech-report-4-easy-ways-to-reduce-your-daily-screen-time-5421.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5421. Tech Report: 4 easy ways to reduce your daily screen time
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
