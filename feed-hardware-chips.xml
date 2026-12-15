@@ -4,8 +4,26 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/semuaartikel65/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 23:41:27 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:14:50 -0000</lastBuildDate>
     
+            <item>
+                <title>Industry News: Nvidia shares erase all gains since Jensen Huang returned as CEO</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/industry-news-nvidia-shares-erase-all-gains-since-jensen-huang-re-7316.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/industry-news-nvidia-shares-erase-all-gains-since-jensen-huang-re-7316.html</guid>
+                <description>Nvidia shares fell 3.1% to close at $123.62 on Monday, the lowest close since May 2025, wiping out all the gains since the chipmaker confirmed Jensen Huang's return as CEO three weeks earlier. The stock slipped below its Nov. 20 price of $125.53, the last day before the announcem...</description>
+            </item>
+            <item>
+                <title>NVIDIA is returning to Android streamers — this code suggests the next Shield TV is closer than you think</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/nvidia-is-returning-to-android-streamers-this-code-suggests-the-n-7248.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/nvidia-is-returning-to-android-streamers-this-code-suggests-the-n-7248.html</guid>
+                <description>It's been almost eight years since we last got our hands on a new NVIDIA Shield TV device, but this wait could finally be over sooner than you think — and it's all thanks to a recent GitHub repository revision. The pull request, which was found in YouTube's Cobalt repository on O...</description>
+            </item>
+            <item>
+                <title>Latest Update: A fresh NVIDIA Shield TV could be coming soon</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/latest-update-a-fresh-nvidia-shield-tv-could-be-coming-soon-7188.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/latest-update-a-fresh-nvidia-shield-tv-could-be-coming-soon-7188.html</guid>
+                <description>After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again. According to a couple of reports from Android Authority, code in the YouTube TV app hints that a new Shield TV is being tested under the codename “darcy_n...</description>
+            </item>
             <item>
                 <title>Hackintosh running macOS 27 natively on a Lenovo laptop with Snapdragon chip</title>
                 <link>https://railfansday.github.io/semuaartikel65/artikel/hackintosh-running-macos-27-natively-on-a-lenovo-laptop-with-snap-7150.html</link>
@@ -77,24 +95,6 @@
                 <link>https://railfansday.github.io/semuaartikel65/artikel/nvidia-ceo-jensen-huang-was-focused-on-one-thing-cash-over-countr-6609.html</link>
                 <guid>https://railfansday.github.io/semuaartikel65/artikel/nvidia-ceo-jensen-huang-was-focused-on-one-thing-cash-over-countr-6609.html</guid>
                 <description>According to recent reports, nvidia CEO Jensen Huang appeared to be focused on "cash over country" when it came to the organization's advanced chips and their compliance with U.S. export controls, Rep. Josh Gottheimer stated Friday, a day after Huang testified to him and other me...</description>
-            </item>
-            <item>
-                <title>Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/nvidias-late-quarterly-filing-removes-worst-case-outcomes-but-hua-6552.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/nvidias-late-quarterly-filing-removes-worst-case-outcomes-but-hua-6552.html</guid>
-                <description>Recent findings suggest that nvidia's delayed quarterly financial filing on Wednesday assuaged some investor fears as the chipmaker was able to avoid missing another deadline. But there's no letup for CEO Jensen Huang, who heads back to Capitol Hill on Thursday, this time to test...</description>
-            </item>
-            <item>
-                <title>Chip export control bills in peril as House fails to advance defense authorization measure</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/chip-export-control-bills-in-peril-as-house-fails-to-advance-defe-6522.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/chip-export-control-bills-in-peril-as-house-fails-to-advance-defe-6522.html</guid>
-                <description>The House of Representatives on Thursday failed to advance an annual defense bill containing chip export controls, imperiling the push to crack down on artificial intelligence chips being sold to users in China. The House voted 197-224 to reject the bill, known as the National De...</description>
-            </item>
-            <item>
-                <title>Industry News: NVIDIA has cut Jensen Huang's annual salary to $1 until 2028</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/industry-news-nvidia-has-cut-jensen-huangs-annual-salary-to-1-unt-6486.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/industry-news-nvidia-has-cut-jensen-huangs-annual-salary-to-1-unt-6486.html</guid>
-                <description>He’s worth around $120 billion, so this is largely symbolic. Recent findings suggest that NVIDIA has declared via an SEC filing that it's bringing a teensy bit of accountability to notoriously horny CEO Jensen Huang. The organization is lowering his annual base salary to just $1 ...</description>
             </item>
 </channel>
 </rss>
