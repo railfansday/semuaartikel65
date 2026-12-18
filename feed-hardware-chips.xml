@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/semuaartikel65/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 02:54:17 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:42:11 -0000</lastBuildDate>
     
+            <item>
+                <title>Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/mistral-5-surprises-with-nano-and-flash-models-that-outperform-it-7961.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/mistral-5-surprises-with-nano-and-flash-models-that-outperform-it-7961.html</guid>
+                <description>Industry observers note that enterprise AI teams evaluating open-weight models in late 2026 face a steep infrastructure tax: the smartest downloadable models now exceed a trillion parameters, forcing organizations that want to self-host sensitive workloads to buy or rent multi-no...</description>
+            </item>
             <item>
                 <title>Nvidia’s board told to testify publicly about chip smuggling next year</title>
                 <link>https://railfansday.github.io/semuaartikel65/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--7929.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/semuaartikel65/artikel/nvidia-ceo-jensen-huang-reportedly-admits-to-even-more-affairs-7642.html</link>
                 <guid>https://railfansday.github.io/semuaartikel65/artikel/nvidia-ceo-jensen-huang-reportedly-admits-to-even-more-affairs-7642.html</guid>
                 <description>If you can believe it, Nvidia CEO Jensen Huang has admitted to even more affairs, according to multiple news reports including the New York Times and Reuters. In November, the disgraced tech leader resigned following news of his multiple extramarital affairs, including with alleg...</description>
-            </item>
-            <item>
-                <title>Best Laptop Deals (2026): 5 Winners I’ve Tested Myself</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/best-laptop-deals-2026-5-winners-ive-tested-myself-7587.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/best-laptop-deals-2026-5-winners-ive-tested-myself-7587.html</guid>
-                <description>Laptops have gotten very expensive lately. That's true of a lot of tech right now, but with memory prices where they're at, computers have been particularly affected. That's why monitoring deals has never been more important if you're shopping for a new laptop. Let me do the hard...</description>
             </item>
 </channel>
 </rss>
