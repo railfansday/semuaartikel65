@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/semuaartikel65/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 16:08:12 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:39:06 -0000</lastBuildDate>
     
+            <item>
+                <title>NVIDIA is returning to Android streamers — this code suggests the next Shield TV is closer than you think</title>
+                <link>https://railfansday.github.io/semuaartikel65/artikel/nvidia-is-returning-to-android-streamers-this-code-suggests-the-n-8277.html</link>
+                <guid>https://railfansday.github.io/semuaartikel65/artikel/nvidia-is-returning-to-android-streamers-this-code-suggests-the-n-8277.html</guid>
+                <description>It's been almost eight years since we last got our hands on a new NVIDIA Shield TV device, but this wait could finally be over sooner than you think — and it's all thanks to a recent GitHub repository upgrade. The pull request, which was found in YouTube's Cobalt repository on Oc...</description>
+            </item>
             <item>
                 <title>Latest Update: A fresh NVIDIA Shield TV could be coming soon</title>
                 <link>https://railfansday.github.io/semuaartikel65/artikel/latest-update-a-fresh-nvidia-shield-tv-could-be-coming-soon-8223.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/semuaartikel65/artikel/your-gpu-capacity-problem-may-be-a-cache-problem-7795.html</link>
                 <guid>https://railfansday.github.io/semuaartikel65/artikel/your-gpu-capacity-problem-may-be-a-cache-problem-7795.html</guid>
                 <description>Presented by WEKARead more. Presented by WEKA. Read more. → Read original article...</description>
-            </item>
-            <item>
-                <title>Police found $200 million worth of NVIDIA chips in stolen tractor-trailers</title>
-                <link>https://railfansday.github.io/semuaartikel65/artikel/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor--7784.html</link>
-                <guid>https://railfansday.github.io/semuaartikel65/artikel/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor--7784.html</guid>
-                <description>These things are showing up just about everywhere. California police found and recovered more than $200 million worth of NVIDIA chips from a pair of tractor-trailers, according to a report by CNBC. This is not a good look, given CEO Jensen Huang's controversies and the fact that ...</description>
             </item>
 </channel>
 </rss>
